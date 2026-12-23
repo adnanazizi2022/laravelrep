@@ -1,0 +1,1 @@
+import{l as e,o as t}from"./wayfinder-BwmbE20F.js";var n=e();function r({message:e,className:r=``,...i}){return e?(0,n.jsx)(`p`,{...i,role:`alert`,className:t(`text-sm leading-relaxed text-error`,r),children:e}):null}export{r as t};

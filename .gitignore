@@ -1,7 +1,9 @@
 /.phpunit.cache
 /bootstrap/ssr
 /node_modules
-/public/build
+# Deploy the compiled Vite assets with the application.
+!/public/build/
+!/public/build/**
 /public/fonts-manifest.dev.json
 /public/hot
 /public/storage
